@@ -25,7 +25,7 @@ A Node.js REST API service built with Express that provides various mathematical
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/Muskanyadav22/bajajround1.git
 cd chitkara-qualifier-node
 ```
 
